@@ -1,0 +1,66 @@
+#!/bin/zsh -l
+# Claudeface launcher.
+#   claudeface          start the hub if needed and open its window
+#   claudeface stop     stop the hub (closes all its Claude sessions)
+#   claudeface restart  stop, then start and open
+HUB_DIR="${0:A:h:h}"
+PORT="${HUB_PORT:-4777}"
+URL="http://127.0.0.1:$PORT"
+PIDFILE="$HUB_DIR/data/server.pid"
+
+running() { curl -s -m 1 "$URL/api/ping" 2>/dev/null | grep -q claude-hub; }
+
+stop() {
+  [ -f "$PIDFILE" ] && kill "$(cat "$PIDFILE")" 2>/dev/null
+  rm -f "$PIDFILE"
+  for i in {1..30}; do running || return 0; sleep 0.1; done
+}
+
+start() {
+  running && return 0
+  mkdir -p "$HUB_DIR/data"
+  cd "$HUB_DIR" || exit 1
+  nohup node server.js >> data/server.log 2>&1 &
+  echo $! > "$PIDFILE"
+  for i in {1..300}; do running && return 0; sleep 0.1; done
+  rm -f "$HUB_DIR/data/.keep-window"
+  echo "Claudeface did not start. See $HUB_DIR/data/server.log" >&2
+  exit 1
+}
+
+# True when a Claudeface window is connected (it reconnects by itself after a restart).
+window_open() {
+  lsof -nP -iTCP@127.0.0.1:$PORT -sTCP:ESTABLISHED 2>/dev/null | awk 'NR>1 && $1 !~ /^node/ && $9 ~ /->127.0.0.1:'$PORT'$/' | grep -q .
+}
+
+open_window() {
+  if [ -d "/Applications/Google Chrome.app" ]; then
+    # Its own Chrome instance (separate profile), so it is a standalone window with its own Dock
+    # icon and is not slowed down by whatever is open in your main Chrome.
+    open -na "Google Chrome" --args --user-data-dir="$HUB_DIR/data/chrome-app" --app="$URL" \
+      --no-first-run --no-default-browser-check --window-size=1600,1000
+  else
+    open "$URL"
+  fi
+}
+
+case "$1" in
+  stop) stop ;;
+  restart)
+    window_open && touch "$HUB_DIR/data/.keep-window"
+    stop
+    # Start through the Claudeface app so macOS credits the server to Claudeface
+    # (not to Terminal or an old launcher) for any permission prompts.
+    if [ -d "$HOME/Applications/Claudeface.app" ] && [ -z "$CLAUDEFACE_FROM_APP" ]; then
+      open -a "$HOME/Applications/Claudeface.app"
+    else
+      start
+      if [ -f "$HUB_DIR/data/.keep-window" ]; then rm -f "$HUB_DIR/data/.keep-window"; else open_window; fi
+    fi
+    ;;
+  *)
+    start
+    if [ -f "$HUB_DIR/data/.keep-window" ]; then rm -f "$HUB_DIR/data/.keep-window"
+    elif [ "$1" != "--no-open" ]; then open_window; fi
+    ;;
+esac

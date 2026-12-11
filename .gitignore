@@ -1,0 +1,258 @@
+
+
+# --- github-backup (keeps keys, libraries and big media off GitHub) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+*secret*.json
+token*.json
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+.next/
+.cache/
+*.log
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.aiff
+*.safetensors
+*.onnx
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.dylib
+*.so
+*.dll
+*.exe
+*.dmg
+*.zip
+*.tar.gz
+*.sqlite
+*.sqlite3
+*.db
+/repos/
+/public/index.html
+**/frames/
+**/renders/
+/data/uploads/2026-10-24/Screenshot\ 2026-10-23\ at\ 5.23.50_PM.png
+/data/uploads/2026-10-24/Screenshot\ 2026-10-24\ at\ 3.07.43_PM.png
+/data/uploads/2026-10-24/Screenshot\ 2026-10-24\ at\ 3.18.42_PM.png
+/data/uploads/2026-10-25/Favorite\ Videos.txt
+/data/uploads/2026-10-25/Screenshot\ 2026-10-24\ at\ 6.37.58_PM.png
+/data/uploads/2026-10-26/EVERYTHING\ AMAZON\ (1).pdf
+/data/uploads/2026-10-26/Screenshot\ 2026-10-25\ at\ 8.33.17_PM.png
+/data/uploads/2026-10-30/IMG_8866.PNG
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/08a39964.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/08a39964.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/08a39964.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/08a39964.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/1fc10fa4.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/1fc10fa4.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/365074b0.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/365074b0.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/649f3e31.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/649f3e31.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/649f3e31.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/75792657.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/75792657.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/75792657.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/75792657.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/76db6b9e.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/76db6b9e.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/76db6b9e.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/76db6b9e.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/8a9fb2d3.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/8a9fb2d3.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/93692564.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/93692564.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/95423d14.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/95423d14.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/9723de91.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/9723de91.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/9978863e.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/9978863e.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/9978863e.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/a2cab193.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/a2cab193.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/a2cab193.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/a2cab193.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ae197b78.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ae197b78.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ca939215.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ca939215.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ca939215.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ca939215.png
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/ca939215.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/cb65122d.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/cb65122d.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/d142144e.jpg
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/d142144e.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/d142144e.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/d142144e.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/da1c8512.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/da1c8512.usage.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/dd5ae013.limits.json
+/public/live/fde99a5b0564f41bc91cd13815f74cd2/dd5ae013.usage.json
+/data/uploads/2026-10-31/Screenshot\ 2026-10-30\ at\ 9.29.25_PM.png
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/08a39964.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/08a39964.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/1fc10fa4.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/1fc10fa4.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/2310f46c.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/2310f46c.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/365074b0.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/365074b0.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/5c2bcbb8.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/5c2bcbb8.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/649f3e31.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/649f3e31.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/75792657.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/75792657.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/76db6b9e.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/76db6b9e.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/8a9fb2d3.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/8a9fb2d3.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/93692564.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/93692564.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/95423d14.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/95423d14.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/9723de91.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/9723de91.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/9978863e.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/9978863e.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/a2cab193.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/a2cab193.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/ca939215.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/ca939215.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/cb65122d.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/cb65122d.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/d142144e.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/d142144e.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/da1c8512.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/da1c8512.usage.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/dd5ae013.limits.json
+/public/live/73b45a214f0684abc5abd7b62dbdcee9/dd5ae013.usage.json
+/data/chrome-app/CertificateRevocation/10937/crl-set
+/data/chrome-app/CertificateRevocation/10938/crl-set
+/data/chrome-app/CertificateRevocation/10940/crl-set
+/data/chrome-app/CertificateRevocation/10943/crl-set
+/data/chrome-app/CertificateRevocation/10946/crl-set
+/data/chrome-app/PKIMetadata/1849/ct_config.pb
+/data/chrome-app/Subresource\ Filter/Unindexed\ Rules/9.74.0/Filtering\ Rules
+/data/chrome-app/WasmTtsEngine/20261110.1/bindings_main.wasm
+/data/chrome-app/component_crx_cache/da8f8e65aab6802421f5bfc3140a74e45e21d8c39b302ac03edba1a511b7649f
+/data/chrome-app/optimization_guide_model_store/43/E6DC4029A1E4B4C1/75457C2F64741937/model.tflite
+/data/uploads/2026-11-02/Screenshot\ 2026-11-02\ at\ 12.25.54_PM.png
+/data/uploads/2026-11-03/Screenshot\ 2026-11-03\ at\ 1.15.35_PM.png
+/data/uploads/2026-11-03/Screenshot\ 2026-11-03\ at\ 12.01.19_PM.png
+/data/uploads/2026-11-04/Screenshot\ 2026-11-04\ at\ 2.15.23_PM.png
+/data/uploads/2026-11-05/Screenshot\ 2026-11-05\ at\ 11.01.32_AM.png
+/data/uploads/2026-11-05/Screenshot\ 2026-11-05\ at\ 12.33.24_PM.png
+/data/uploads/2026-11-05/Screenshot\ 2026-11-05\ at\ 12.33.48_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 7.22.55_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 7.36.54_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.21.00_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.23.40_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.25.50_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.27.28_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.30.38_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.31.44_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.33.22_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.34.14_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.34.54_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-06\ at\ 8.36.13_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 11.24.26_AM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 3.14.49_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 3.17.05_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 3.18.07_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 3.21.37_PM.png
+/data/uploads/2026-11-07/Screenshot\ 2026-11-07\ at\ 3.49.02_PM.png
+/data/uploads/2026-11-09/Screenshot\ 2026-11-09\ at\ 1.07.53_PM.png
+/data/uploads/2026-11-09/Screenshot\ 2026-11-09\ at\ 12.18.11_PM.png
+/data/uploads/2026-11-09/Screenshot\ 2026-11-09\ at\ 12.52.25_PM.png
+/data/uploads/2026-11-09/Screenshot\ 2026-11-09\ at\ 9.33.05_AM.png
+/data/uploads/2026-11-10/PNG\ image.png
+/data/uploads/2026-11-10/Polymarket\ Bot\ Archetecture\ and\ thing\ to\ take\ into\ account.pdf
+/data/uploads/2026-11-11/PNG\ image.png
+/data/uploads/2026-11-13/Screenshot\ 2026-11-12\ at\ 4.45.02_PM.png
+/public/live/33ec5ae6510be070371867e5fad159a5/08a39964.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/08a39964.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/0cefc5b3.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/0cefc5b3.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/1b923ba9.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/1b923ba9.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/1fc10fa4.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/1fc10fa4.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/2310f46c.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/2310f46c.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/2442ac22.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/2442ac22.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/365074b0.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/365074b0.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/3dc0b140.jpg
+/public/live/33ec5ae6510be070371867e5fad159a5/3dc0b140.json
+/public/live/33ec5ae6510be070371867e5fad159a5/3dc0b140.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/3dc0b140.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/47f75805.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/47f75805.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/5c2bcbb8.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/5c2bcbb8.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/649f3e31.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/649f3e31.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/65a7290f.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/65a7290f.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/6e0ce5f7.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/6e0ce5f7.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/76db6b9e.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/76db6b9e.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/90a0429b.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/90a0429b.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/93692564.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/93692564.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/96cd2c5b.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/96cd2c5b.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/9978863e.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/9978863e.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/a2cab193.json
+/public/live/33ec5ae6510be070371867e5fad159a5/a2cab193.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/a2cab193.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/a71bb4a7.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/a71bb4a7.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/c7ee822c.jpg
+/public/live/33ec5ae6510be070371867e5fad159a5/c7ee822c.json
+/public/live/33ec5ae6510be070371867e5fad159a5/c7ee822c.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/c7ee822c.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/ca939215.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/ca939215.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/d142144e.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/d142144e.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/da1c8512.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/da1c8512.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/dd5ae013.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/dd5ae013.usage.json
+/public/live/33ec5ae6510be070371867e5fad159a5/e2a46840.limits.json
+/public/live/33ec5ae6510be070371867e5fad159a5/e2a46840.usage.json
+# --- end github-backup ---
+/public/mini/
+
+# browser profile (cookies, logins, history): never on GitHub
+/data/chrome-app/
